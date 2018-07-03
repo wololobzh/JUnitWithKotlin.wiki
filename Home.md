@@ -14,3 +14,10 @@ dependencies {
 //...
 }
 ```
+
+Un projet Android a par défaut trois dossiers dans le dossier src :
+* Le dossier main contient les sources de l'application.
+* Le dossier Test contient les tests unitaires pouvant être exécutés en local.
+* Le dossier AndroidTest qui contient les tests unitaires devant être utilisés sur un appareil mobile ou un émulateur.
+
+
