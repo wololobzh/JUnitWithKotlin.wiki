@@ -1,5 +1,3 @@
-Welcome to the JUnitWithKotlin wiki!
-
 # Présentation
 
 Les tests unitaires permettent de s'assurer du bon fonctionnement d'une unité de programme. Il est indispensable de mettre en place des tests unitaires tout au long du développement d'une application. 
