@@ -5,7 +5,7 @@ Welcome to the JUnitWithKotlin wiki!
 Les tests unitaires permettent de s'assurer du bon fonctionnement d'une unité de programme. Il est indispensable de mettre en place des tests unitaires tout au long du développement d'une application. 
 JUnit est le célèbre Framework permettant de réaliser des tests unitaires. 
 
-Par défaut, dans projet Android, la librairie JUnit est présente dans le fichier de dépendances build.gradle :
+Par défaut, dans un projet Android, la librairie JUnit est présente dans le fichier de dépendances build.gradle :
 
 ```
 dependencies {
