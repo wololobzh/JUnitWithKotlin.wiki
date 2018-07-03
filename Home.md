@@ -22,7 +22,7 @@ Un projet Android a par défaut trois dossiers dans le dossier src :
 
 # Procédure
 
-Pour créer une classe de test JUnit 4 de base, il est nécessaire de créer une classe Kotlin contenant une ou plusieurs fonctions de test. Les fonctions de test commencent par l'annotation @Test et contiennent les instructions permettant de vérifier une fonctionnalité unique.
+Pour créer une classe de test JUnit 4 de base, il est nécessaire de créer une classe Kotlin contenant une ou plusieurs fonctions de test. Une fonction de test commence par l'annotation @Test et contient les instructions permettant de vérifier une fonctionnalité unique.
 
 
 
