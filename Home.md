@@ -20,7 +20,10 @@ Un projet Android a par défaut trois dossiers dans le dossier src :
 * Le dossier Test contient les tests unitaires pouvant être exécutés en local.
 * Le dossier AndroidTest qui contient les tests unitaires devant être utilisés sur un appareil mobile ou un émulateur.
 
-# Procédure pour créer un test unitaire
+# Procédure
+
+Pour créer une classe de test JUnit 4 de base, il est nécessaire de créer une classe Kotlin contenant une ou plusieurs fonctions de test. Les fonctions de test commencent par l'annotation @Test et contiennent les instructions permettant de vérifier une fonctionnalité unique.
+
 
 
 
