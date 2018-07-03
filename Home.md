@@ -9,7 +9,7 @@ Par défaut, la librairie JUnit est présente dans le fichier de dépendances bu
 
 ```
 dependencies {
-//..
+//...
     testImplementation 'junit:junit:4.12'
 //...
 }
